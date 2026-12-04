@@ -1,7 +1,7 @@
 name: intercom_flutter
 description: Flutter plugin for Intercom integration. Provides in-app messaging
   and help-center Intercom services
-version: 9.7.0
+version: 9.7.1
 homepage: https://github.com/deepak786/intercom_flutter
 funding:
   - https://github.com/sponsors/deepak786

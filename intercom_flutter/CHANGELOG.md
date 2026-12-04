@@ -1,5 +1,9 @@
 # Changelog
 
+## 9.7.1
+
+* Bump Intercom Android SDK version to [19.0.1](https://github.com/intercom/intercom-android/releases/tag/19.0.1)
+
 ## 9.7.0
 
 * Bump Intercom Android SDK version to [19.0.0](https://github.com/intercom/intercom-android/releases/tag/19.0.0)
