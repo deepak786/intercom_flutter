@@ -6,9 +6,12 @@
 package_swift = File.read(File.join(__dir__, 'intercom_flutter', 'Package.swift'))
 intercom_version = package_swift.match(/exact:\s*"([^"]+)"/)[1]
 
+pubspec = File.read(File.join(__dir__, '..', 'pubspec.yaml'))
+plugin_version = pubspec.match(/^version:\s*(\S+)/)[1].gsub('+', '-')
+
 Pod::Spec.new do |s|
   s.name             = 'intercom_flutter'
-  s.version          = '9.0.0'
+  s.version          = plugin_version
   s.summary          = 'Intercom integration for Flutter'
   s.description      = <<-DESC
 A new flutter plugin project.
