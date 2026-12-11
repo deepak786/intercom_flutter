@@ -1,5 +1,10 @@
 # Changelog
 
+## 9.7.3
+
+* Added `ios/Intercom.podspec` so apps that use CocoaPods can install Intercom iOS SDK versions that are not on CocoaPods trunk. Intercom no longer publishes to trunk, which became read-only on 2 December 2026, so since 9.7.2 (Intercom iOS 19.14.0) CocoaPods can't find the `Intercom` pod. From 9.7.3, add one line to your `Podfile` to fix it. See the [CocoaPods](README.md#cocoapods) section of the README. ([#682](https://github.com/deepak786/intercom_flutter/issues/682))
+* `intercom_flutter.podspec` now reads its version from `pubspec.yaml` instead of a fixed `9.0.0`.
+
 ## 9.7.2
 
 * Bump Intercom iOS SDK version to [19.14.0](https://github.com/intercom/intercom-ios/releases/tag/19.14.0)
