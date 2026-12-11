@@ -117,7 +117,7 @@ Make sure that you have a `NSPhotoLibraryUsageDescription` entry in your `Info.p
 #### CocoaPods
 Intercom no longer publishes the iOS SDK to CocoaPods trunk, which became read-only on 2 December 2026. The last version on trunk is 19.13.0, so from `9.7.2` this plugin installs out of the box only with [Swift Package Manager](https://docs.flutter.dev/packages-and-plugins/swift-package-manager/for-app-developers).
 
-If your app still resolves plugins through CocoaPods (for example with `enable-swift-package-manager: false`), add this line to the `Runner` target in `ios/Podfile`, after `flutter_install_all_ios_pods`:
+If your app still resolves plugins through CocoaPods (for example with `enable-swift-package-manager: false`), `pod install` fails with `CocoaPods could not find compatible versions for pod "Intercom"`. To fix it, add this line to the `Runner` target in `ios/Podfile`, after `flutter_install_all_ios_pods`:
 
 ```ruby
 pod 'Intercom', :podspec => '.symlinks/plugins/intercom_flutter/ios/Intercom.podspec'
