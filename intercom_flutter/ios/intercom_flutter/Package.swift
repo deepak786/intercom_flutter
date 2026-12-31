@@ -12,12 +12,14 @@ let package = Package(
         .library(name: "intercom-flutter", targets: ["intercom_flutter"])
     ],
     dependencies: [
+        .package(name: "FlutterFramework", path: "../FlutterFramework"),
         .package(url: "https://github.com/intercom/intercom-ios-sp.git", exact: "19.14.2")
     ],
     targets: [
         .target(
             name: "intercom_flutter",
             dependencies: [
+                .product(name: "FlutterFramework", package: "FlutterFramework"),
                 .product(name: "Intercom", package: "intercom-ios-sp")
             ],
             resources: [],
